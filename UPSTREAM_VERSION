@@ -1,7 +1,7 @@
 # 上游版本溯源真值（由 scripts/track-upstream.sh 自动维护）
-UPSTREAM_TAG=dsh-v0.2.3-alpha.3
-UPSTREAM_VERSION=0.2.3-alpha.3
-UPSTREAM_COMMIT=841f76d3c51966375ebed9b25512ebce4ac02079
+UPSTREAM_TAG=dsh-v0.2.3-alpha.4
+UPSTREAM_VERSION=0.2.3-alpha.4
+UPSTREAM_COMMIT=da0d9842537f4ce472691d53ad9467eaa5a0b0a8
 UPSTREAM_REPO=https://github.com/deepseek-ai/deepseek-harness
-NPM_VERSION=0.2.3-alpha.3
-TRACKED_AT=2026-11-29
+NPM_VERSION=0.2.3-alpha.4
+TRACKED_AT=2026-12-05
